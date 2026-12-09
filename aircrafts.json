@@ -369,7 +369,7 @@
         "LXN": false,
         "TITLE": "ASW28",
         "MAX_WEIGHT_KG": 525,
-        "VNE_TAS_KPH": 280,
+        "VNE_TAS_KPH": 282,
         "POLAR_WEIGHT_KG": 330,
         "POLAR_CURVE": [
           [
@@ -603,7 +603,7 @@
         "LXN": true,
         "TITLE": "JS3-15 (Madolo)",
         "MAX_WEIGHT_KG": 525,
-        "VNE_TAS_KPH": 293.4,
+        "VNE_TAS_KPH": 292,
         "POLAR_WEIGHT_KG": 363,
         "POLAR_CURVE": [
           [
@@ -724,7 +724,7 @@
         "LXN": true,
         "TITLE": "JS3-18 (BC)",
         "MAX_WEIGHT_KG": 600,
-        "VNE_TAS_KPH": 293.4,
+        "VNE_TAS_KPH": 292,
         "POLAR_WEIGHT_KG": 400,
         "POLAR_CURVE": [
           [
@@ -958,7 +958,7 @@
         "LXN": true,
         "TITLE": "LS4 (Madolo)",
         "MAX_WEIGHT_KG": 525,
-        "VNE_TAS_KPH": 280,
+        "VNE_TAS_KPH": 282,
         "POLAR_WEIGHT_KG": 400,
         "POLAR_CURVE": [
           [
@@ -1087,7 +1087,7 @@
         "LXN": false,
         "TITLE": "DG808S (Touching Cloud)",
         "MAX_WEIGHT_KG": 600,
-        "VNE_TAS_KPH": 280,
+        "VNE_TAS_KPH": 282,
         "POLAR_WEIGHT_KG": 400,
         "POLAR_CURVE": [
           [
@@ -1305,6 +1305,24 @@
             75
           ]
         ]
+      }
+    ]
+  },
+  "AS8": {
+    "TITLE_STRS": [
+      "ka8",
+      "ka 8",
+      "k8 ",
+      " k8"
+    ],
+    "VARIANTS": [
+      {
+        "WING_SPAN": 15,
+        "KEY": "AS8",
+        "LXN": false,
+        "TITLE": "Ka8 (LoneWolf)",
+        "MAX_WEIGHT_KG": 310,
+        "VNE_TAS_KPH": 209
       }
     ]
   },
@@ -2008,7 +2026,7 @@
         "LXN": false,
         "TITLE": "ASK21 (f7 Simulations)",
         "MAX_WEIGHT_KG": 600,
-        "VNE_TAS_KPH": 280,
+        "VNE_TAS_KPH": 292,
         "POLAR_WEIGHT_KG": 437,
         "POLAR_CURVE": [
           [
@@ -2367,7 +2385,7 @@
         "LXN": false,
         "TITLE": "DIANA2 (SCD-56-2)",
         "MAX_WEIGHT_KG": 500,
-        "VNE_TAS_KPH": 270,
+        "VNE_TAS_KPH": 282,
         "POLAR_WEIGHT_KG": 363,
         "POLAR_CURVE": [
           [
