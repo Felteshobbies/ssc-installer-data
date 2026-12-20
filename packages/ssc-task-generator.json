@@ -1,0 +1,29 @@
+{
+  "key": "ssc-task-generator",
+  "name": "SSC Task Generator",
+  "category": "tasks",
+  "forMsfs2020": false,
+  "forMsfs2024": true,
+  "required": false,
+  "communityInstall": false,
+  "targetDirectory": "SSC Task Generator",
+  "type": "setup",
+  "shortDescription": "SSC Task Generator lets you generate soaring tasks anywhere in the world for MSFS 2024.",
+  "description": "Choose your favourite flying area or let Surprise Me take you somewhere new. From thermal soaring over the flatlands to ridge running in the mountains, the generator creates routes tailored to the terrain and recommends matching weather conditions. Or take on the Daily Challenge and fly the same task as the rest of the community.",
+  "setupUrl": "https://github.com/GeorgOrtner/ssc-task-generator-releases/releases/latest/download/SSC_Task_Generator_Setup.exe",
+  "setupArgs": "/S /D={installDir}",
+  "launchExe": "ssc-task-generator.exe",
+  "remoteVersion": {
+    "type": "githubRelease",
+    "owner": "GeorgOrtner",
+    "repo": "ssc-task-generator-releases"
+  },
+  "localVersion": {
+    "type": "registry",
+    "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\SSC Task Generator",
+    "valueName": "DisplayVersion"
+  },
+  "links": [
+    { "title": "Release notes", "url": "https://github.com/GeorgOrtner/ssc-task-generator-releases/releases" }
+  ]
+}

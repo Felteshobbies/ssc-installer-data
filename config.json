@@ -1,8 +1,8 @@
 {
   "version": 1,
   "installer": {
-    "latestVersion": "1.0.22",
-    "downloadUrl": "https://github.com/Felteshobbies/ssc-installer-data/releases/download/v1.0.22/SSC-Installer.exe"
+    "latestVersion": "1.0.23",
+    "downloadUrl": "https://github.com/Felteshobbies/ssc-installer-data/releases/download/v1.0.23/SSC-Installer.exe"
   },
   "home": {
     "links": [
@@ -22,8 +22,9 @@
     { "key": "towplanes", "title": "Towplanes" },
     { "key": "tools", "title": "Tools" }
   ],
-  "packages": [
+  "packages": [    
     "b21_taskplanner",
+    "ssc-task-generator",
     "nb21-logger",
     "AS33me",
     "AS33got",
@@ -44,7 +45,6 @@
     "SZD-30_PIRAT",
     "B21_Pirat_mod",
     "SSC_towplane_robin",
-    "weight_and_balance",
-    "wesimglide"
+    "weight_and_balance"
   ]
 }
