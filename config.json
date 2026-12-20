@@ -1,8 +1,8 @@
 {
   "version": 1,
   "installer": {
-    "latestVersion": "1.0.18",
-    "downloadUrl": "https://github.com/Felteshobbies/ssc-installer-data/releases/download/v1.0.18/SSC-Installer.exe"
+    "latestVersion": "1.0.19",
+    "downloadUrl": "https://github.com/Felteshobbies/ssc-installer-data/releases/download/v1.0.19/SSC-Installer.exe"
   },
   "home": {
     "links": [
@@ -40,6 +40,7 @@
     "ssc-tracker",    
     "SSC-Weather-MSFS_2024",
     "SSC-Weather-MSFS_2020",
+    "ssc-dynamic-weather",
     "SZD-30_PIRAT",
     "B21_Pirat_mod",
     "SSC_towplane_robin",

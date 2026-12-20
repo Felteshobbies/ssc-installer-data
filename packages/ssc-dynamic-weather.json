@@ -1,0 +1,27 @@
+{
+  "key": "ssc-dynamic-weather",
+  "name": "SSC Dynamic Weather",
+  "category": "weather",
+  "forMsfs2020": false,
+  "forMsfs2024": true,
+  "required": true,
+  "communityInstall": false,
+  "targetDirectory": "SSC-Dynamic-Weather",
+  "type": "binary",
+  "shortDescription": "Gradually changing soaring weather, identical for every pilot of a group flight",
+  "description": "SSC Dynamic Weather builds a weather plan from SSC soaring presets: stages with wind, thermals, clouds, rain and ridge wind, which change gradually during the flight. A small bridge inside the simulator writes that plan into the flight second by second. The plan is saved as a DWPR file; everybody who opens the same file at the same event flies the same sky. The app installs its MSFS 2024 Community package by itself and updates itself at start.",
+  "downloadUrl": "https://github.com/GeorgOrtner/ssc-dynamic-weather/releases/latest/download/ssc-dynamic-weather.exe",
+  "launchExe": "ssc-dynamic-weather.exe",
+  "remoteVersion": {
+    "type": "githubRelease",
+    "owner": "GeorgOrtner",
+    "repo": "ssc-dynamic-weather"
+  },
+  "localVersion": {
+    "type": "fileVersion",
+    "path": "ssc-dynamic-weather.exe"
+  },
+  "links": [
+    { "title": "Downloads & release notes", "url": "https://github.com/GeorgOrtner/ssc-dynamic-weather/releases" }
+  ]
+}
