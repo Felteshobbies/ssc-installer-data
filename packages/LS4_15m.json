@@ -11,7 +11,7 @@
   "type": "binary",
   "shortDescription": "Madolo & B21",
   "description": "Standard Class glider (15m, no flaps) with ballast and competition instruments. This was a competition racing glider from the 1980's, winning the first two places in the World Championship 1981 and the first SIX places in 1983. It is easy to fly with great handling and carries ballast well.",
-  "downloadUrl": "https://github.com/Felteshobbies/ssc-installer-data/releases/download/LS4_MadoloB21_1.6.3/LS4_MadoloB21_1.6.3_zZYkj.zip",
+  "downloadUrl": "https://github.com/Felteshobbies/ssc-installer-data/releases/download/LS4_MadoloB21_1.6.3/LS4_MadoloB21_1.6.3.zip",
   "remoteVersion": {
     "type": "configValue",
     "version": "1.6.3"
