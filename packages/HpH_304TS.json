@@ -1,0 +1,26 @@
+{
+  "key": "HpH_304TS",
+  "name": "HpH 304TS Twin Shark",
+  "title": "HpH 304TS Twin Shark",
+  "category": "glider",
+  "forMsfs2020": false,
+  "forMsfs2024": true,
+  "communityInstall": true,
+  "targetDirectory": "HpH-Twin-Shark-gliding.si",
+  "type": "shop",
+  "url": "https://flightsim.to/addon/124296/hph-304ts-twin-shark",
+  "shortDescription": "gliding.si Twin Shark for MSFS 2024",
+  "description": "The HpH 304TS Twin Shark is a two-seat, 20 m flapped sailplane from the Czech manufacturer HpH Sailplanes with a maximum weight of 850 kg. The add-on by gliding.si includes eight variants: BSS (Binder SOLO self-launcher), FES (electric sustainer in the nose), RES (electric self-launcher) and JS (jet sustainer), each with big or small winglets. The two-seat cockpit features LX9070, S8, ACD57 and radio screens.",
+  "remoteVersion": {
+    "type": "configValue",
+    "version": "0.3.0"
+  },
+  "localVersion": {
+    "type": "fileContent",
+    "path": "manifest.json",
+    "pattern": "\"package_version\":\\s*\"([^\"]+)\""
+  },
+  "links": [
+    { "title": "flightsim.to", "url": "https://flightsim.to/addon/124296/hph-304ts-twin-shark" }
+  ]
+}
